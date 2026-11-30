@@ -2,7 +2,7 @@
 // Source: cloudflare/worker assemble() — regenerate with: npm run seed.
 // The live dashboard prefers the Worker /api/data; this is the fallback when offline.
 window.F1_DATA = {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "model": "js-weighted-montecarlo-v2",
   "model_cv_mae": 2.71,
   "seasons_used": [
@@ -235,15 +235,15 @@ window.F1_DATA = {
       "team_name": "Mercedes",
       "color": "#27F4D2",
       "number": 12,
-      "predicted_points": 417.9,
+      "predicted_points": 442.9,
       "win_probability": 0.2709,
       "championship_win_probability": 1,
       "podium_probability": 0.6405,
       "avg_predicted_position": 1,
-      "current_real_points": 402,
+      "current_real_points": 427,
       "current_real_position": 1,
-      "current_wins": 9,
-      "max_possible_points": 427,
+      "current_wins": 10,
+      "max_possible_points": 452,
       "points_behind_leader": 0,
       "mathematically_eliminated": false,
       "expected_dnfs": 0.2,
@@ -258,45 +258,22 @@ window.F1_DATA = {
       "team_name": "Red Bull Racing",
       "color": "#3671C6",
       "number": 3,
-      "predicted_points": 317.7,
+      "predicted_points": 329.7,
       "win_probability": 0.1355,
       "championship_win_probability": 0,
       "podium_probability": 0.5775,
       "avg_predicted_position": 2,
-      "current_real_points": 304,
+      "current_real_points": 316,
       "current_real_position": 2,
       "current_wins": 4,
-      "max_possible_points": 329,
-      "points_behind_leader": 98,
+      "max_possible_points": 341,
+      "points_behind_leader": 111,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 6
     },
     {
       "rank": 3,
-      "driver_id": "hamilton",
-      "name": "Lewis Hamilton",
-      "short": "HAM",
-      "team": "ferrari",
-      "team_name": "Ferrari",
-      "color": "#E8002D",
-      "number": 44,
-      "predicted_points": 276.5,
-      "win_probability": 0.0542,
-      "championship_win_probability": 0,
-      "podium_probability": 0.31,
-      "avg_predicted_position": 5,
-      "current_real_points": 267,
-      "current_real_position": 3,
-      "current_wins": 1,
-      "max_possible_points": 292,
-      "points_behind_leader": 135,
-      "mathematically_eliminated": true,
-      "expected_dnfs": 0.2,
-      "experience_seasons": 6
-    },
-    {
-      "rank": 4,
       "driver_id": "russell",
       "name": "George Russell",
       "short": "RUS",
@@ -304,22 +281,22 @@ window.F1_DATA = {
       "team_name": "Mercedes",
       "color": "#27F4D2",
       "number": 63,
-      "predicted_points": 276.1,
+      "predicted_points": 294.1,
       "win_probability": 0.0903,
       "championship_win_probability": 0,
       "podium_probability": 0.479,
       "avg_predicted_position": 3,
-      "current_real_points": 264,
-      "current_real_position": 4,
+      "current_real_points": 282,
+      "current_real_position": 3,
       "current_wins": 3,
-      "max_possible_points": 289,
-      "points_behind_leader": 138,
+      "max_possible_points": 307,
+      "points_behind_leader": 145,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 6
     },
     {
-      "rank": 5,
+      "rank": 4,
       "driver_id": "norris",
       "name": "Lando Norris",
       "short": "NOR",
@@ -327,16 +304,39 @@ window.F1_DATA = {
       "team_name": "McLaren",
       "color": "#FF8000",
       "number": 1,
-      "predicted_points": 274.7,
+      "predicted_points": 284.7,
       "win_probability": 0.0677,
       "championship_win_probability": 0,
       "podium_probability": 0.388,
       "avg_predicted_position": 4,
-      "current_real_points": 264,
+      "current_real_points": 274,
       "current_real_position": 5,
       "current_wins": 3,
-      "max_possible_points": 289,
-      "points_behind_leader": 138,
+      "max_possible_points": 299,
+      "points_behind_leader": 153,
+      "mathematically_eliminated": true,
+      "expected_dnfs": 0.2,
+      "experience_seasons": 6
+    },
+    {
+      "rank": 5,
+      "driver_id": "hamilton",
+      "name": "Lewis Hamilton",
+      "short": "HAM",
+      "team": "ferrari",
+      "team_name": "Ferrari",
+      "color": "#E8002D",
+      "number": 44,
+      "predicted_points": 284.5,
+      "win_probability": 0.0542,
+      "championship_win_probability": 0,
+      "podium_probability": 0.31,
+      "avg_predicted_position": 5,
+      "current_real_points": 275,
+      "current_real_position": 4,
+      "current_wins": 1,
+      "max_possible_points": 300,
+      "points_behind_leader": 152,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 6
@@ -350,16 +350,16 @@ window.F1_DATA = {
       "team_name": "Ferrari",
       "color": "#E8002D",
       "number": 16,
-      "predicted_points": 258,
+      "predicted_points": 264,
       "win_probability": 0.0452,
       "championship_win_probability": 0,
       "podium_probability": 0.2115,
       "avg_predicted_position": 6,
-      "current_real_points": 250,
+      "current_real_points": 256,
       "current_real_position": 6,
       "current_wins": 1,
-      "max_possible_points": 275,
-      "points_behind_leader": 152,
+      "max_possible_points": 281,
+      "points_behind_leader": 171,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 6
@@ -373,16 +373,16 @@ window.F1_DATA = {
       "team_name": "McLaren",
       "color": "#FF8000",
       "number": 81,
-      "predicted_points": 173.9,
+      "predicted_points": 188.9,
       "win_probability": 0.0387,
       "championship_win_probability": 0,
       "podium_probability": 0.1495,
       "avg_predicted_position": 7,
-      "current_real_points": 167,
+      "current_real_points": 182,
       "current_real_position": 7,
       "current_wins": 0,
-      "max_possible_points": 192,
-      "points_behind_leader": 235,
+      "max_possible_points": 207,
+      "points_behind_leader": 245,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 3
@@ -396,16 +396,16 @@ window.F1_DATA = {
       "team_name": "Red Bull Racing",
       "color": "#3671C6",
       "number": 6,
-      "predicted_points": 127.8,
+      "predicted_points": 131.8,
       "win_probability": 0.0339,
       "championship_win_probability": 0,
       "podium_probability": 0.1015,
       "avg_predicted_position": 8,
-      "current_real_points": 122,
+      "current_real_points": 126,
       "current_real_position": 8,
       "current_wins": 0,
-      "max_possible_points": 147,
-      "points_behind_leader": 280,
+      "max_possible_points": 151,
+      "points_behind_leader": 301,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 1
@@ -419,16 +419,16 @@ window.F1_DATA = {
       "team_name": "Racing Bulls",
       "color": "#6692FF",
       "number": 30,
-      "predicted_points": 93.9,
+      "predicted_points": 95.9,
       "win_probability": 0.0301,
       "championship_win_probability": 0,
       "podium_probability": 0.063,
       "avg_predicted_position": 9,
-      "current_real_points": 89,
+      "current_real_points": 91,
       "current_real_position": 9,
       "current_wins": 0,
-      "max_possible_points": 114,
-      "points_behind_leader": 313,
+      "max_possible_points": 116,
+      "points_behind_leader": 336,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 3
@@ -451,7 +451,7 @@ window.F1_DATA = {
       "current_real_position": 10,
       "current_wins": 0,
       "max_possible_points": 77,
-      "points_behind_leader": 350,
+      "points_behind_leader": 375,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 6
@@ -474,7 +474,7 @@ window.F1_DATA = {
       "current_real_position": 11,
       "current_wins": 0,
       "max_possible_points": 63,
-      "points_behind_leader": 364,
+      "points_behind_leader": 389,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 0
@@ -497,7 +497,7 @@ window.F1_DATA = {
       "current_real_position": 12,
       "current_wins": 0,
       "max_possible_points": 60,
-      "points_behind_leader": 367,
+      "points_behind_leader": 392,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 1
@@ -520,13 +520,36 @@ window.F1_DATA = {
       "current_real_position": 13,
       "current_wins": 0,
       "max_possible_points": 48,
-      "points_behind_leader": 379,
+      "points_behind_leader": 404,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 2
     },
     {
       "rank": 14,
+      "driver_id": "bortoleto",
+      "name": "Gabriel Bortoleto",
+      "short": "BOR",
+      "team": "audi",
+      "team_name": "Audi",
+      "color": "#00E701",
+      "number": 5,
+      "predicted_points": 15.1,
+      "win_probability": 0.0135,
+      "championship_win_probability": 0,
+      "podium_probability": 0,
+      "avg_predicted_position": 20,
+      "current_real_points": 15,
+      "current_real_position": 14,
+      "current_wins": 0,
+      "max_possible_points": 40,
+      "points_behind_leader": 412,
+      "mathematically_eliminated": true,
+      "expected_dnfs": 0.2,
+      "experience_seasons": 1
+    },
+    {
+      "rank": 15,
       "driver_id": "hulkenberg",
       "name": "Nico Hulkenberg",
       "short": "HUL",
@@ -543,33 +566,10 @@ window.F1_DATA = {
       "current_real_position": 15,
       "current_wins": 0,
       "max_possible_points": 39,
-      "points_behind_leader": 388,
+      "points_behind_leader": 413,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 4
-    },
-    {
-      "rank": 15,
-      "driver_id": "bortoleto",
-      "name": "Gabriel Bortoleto",
-      "short": "BOR",
-      "team": "audi",
-      "team_name": "Audi",
-      "color": "#00E701",
-      "number": 5,
-      "predicted_points": 14.1,
-      "win_probability": 0.0135,
-      "championship_win_probability": 0,
-      "podium_probability": 0,
-      "avg_predicted_position": 20,
-      "current_real_points": 14,
-      "current_real_position": 14,
-      "current_wins": 0,
-      "max_possible_points": 39,
-      "points_behind_leader": 388,
-      "mathematically_eliminated": true,
-      "expected_dnfs": 0.2,
-      "experience_seasons": 1
     },
     {
       "rank": 16,
@@ -589,7 +589,7 @@ window.F1_DATA = {
       "current_real_position": 16,
       "current_wins": 0,
       "max_possible_points": 36,
-      "points_behind_leader": 391,
+      "points_behind_leader": 416,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 6
@@ -612,7 +612,7 @@ window.F1_DATA = {
       "current_real_position": 18,
       "current_wins": 0,
       "max_possible_points": 32,
-      "points_behind_leader": 395,
+      "points_behind_leader": 420,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 5
@@ -635,7 +635,7 @@ window.F1_DATA = {
       "current_real_position": 17,
       "current_wins": 0,
       "max_possible_points": 32,
-      "points_behind_leader": 395,
+      "points_behind_leader": 420,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 6
@@ -658,7 +658,7 @@ window.F1_DATA = {
       "current_real_position": 19,
       "current_wins": 0,
       "max_possible_points": 30,
-      "points_behind_leader": 397,
+      "points_behind_leader": 422,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 5
@@ -681,7 +681,7 @@ window.F1_DATA = {
       "current_real_position": 24,
       "current_wins": 0,
       "max_possible_points": 25,
-      "points_behind_leader": 402,
+      "points_behind_leader": 427,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 5
@@ -704,7 +704,7 @@ window.F1_DATA = {
       "current_real_position": 22,
       "current_wins": 0,
       "max_possible_points": 25,
-      "points_behind_leader": 402,
+      "points_behind_leader": 427,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 6
@@ -727,7 +727,7 @@ window.F1_DATA = {
       "current_real_position": 23,
       "current_wins": 0,
       "max_possible_points": 25,
-      "points_behind_leader": 402,
+      "points_behind_leader": 427,
       "mathematically_eliminated": true,
       "expected_dnfs": 0.2,
       "experience_seasons": 4
@@ -739,19 +739,19 @@ window.F1_DATA = {
       "constructor_id": "mercedes",
       "name": "Mercedes",
       "color": "#27F4D2",
-      "predicted_points": 694,
+      "predicted_points": 737,
       "championship_win_probability": 1,
-      "current_real_points": 666,
-      "current_wins": 12
+      "current_real_points": 709,
+      "current_wins": 13
     },
     {
       "rank": 2,
       "constructor_id": "ferrari",
       "name": "Ferrari",
       "color": "#E8002D",
-      "predicted_points": 534.5,
+      "predicted_points": 548.5,
       "championship_win_probability": 0,
-      "current_real_points": 517,
+      "current_real_points": 531,
       "current_wins": 2
     },
     {
@@ -759,9 +759,9 @@ window.F1_DATA = {
       "constructor_id": "mclaren",
       "name": "McLaren",
       "color": "#FF8000",
-      "predicted_points": 448.6,
+      "predicted_points": 473.6,
       "championship_win_probability": 0,
-      "current_real_points": 431,
+      "current_real_points": 456,
       "current_wins": 3
     },
     {
@@ -769,9 +769,9 @@ window.F1_DATA = {
       "constructor_id": "red_bull",
       "name": "Red Bull Racing",
       "color": "#3671C6",
-      "predicted_points": 445.5,
+      "predicted_points": 461.5,
       "championship_win_probability": 0,
-      "current_real_points": 440,
+      "current_real_points": 456,
       "current_wins": 4
     },
     {
@@ -779,9 +779,9 @@ window.F1_DATA = {
       "constructor_id": "rb",
       "name": "Racing Bulls",
       "color": "#6692FF",
-      "predicted_points": 132.5,
+      "predicted_points": 134.5,
       "championship_win_probability": 0,
-      "current_real_points": 114,
+      "current_real_points": 116,
       "current_wins": 0
     },
     {
@@ -809,9 +809,9 @@ window.F1_DATA = {
       "constructor_id": "audi",
       "name": "Audi",
       "color": "#00E701",
-      "predicted_points": 28.2,
+      "predicted_points": 29.2,
       "championship_win_probability": 0,
-      "current_real_points": 28,
+      "current_real_points": 29,
       "current_wins": 0
     },
     {
@@ -1951,23 +1951,28 @@ window.F1_DATA = {
       "top5": [
         {
           "driver_id": "antonelli",
-          "win_prob": 0.2709
-        },
-        {
-          "driver_id": "max_verstappen",
-          "win_prob": 0.1355
+          "win_prob": null,
+          "position": 1
         },
         {
           "driver_id": "russell",
-          "win_prob": 0.0903
+          "win_prob": null,
+          "position": 2
+        },
+        {
+          "driver_id": "piastri",
+          "win_prob": null,
+          "position": 3
+        },
+        {
+          "driver_id": "max_verstappen",
+          "win_prob": null,
+          "position": 4
         },
         {
           "driver_id": "norris",
-          "win_prob": 0.0677
-        },
-        {
-          "driver_id": "hamilton",
-          "win_prob": 0.0542
+          "win_prob": null,
+          "position": 5
         }
       ],
       "predicted_top5": [
@@ -3331,15 +3336,15 @@ window.F1_DATA = {
     "name": "Abu Dhabi GP",
     "date": "2026-12-06",
     "circuit_id": "abu_dhabi",
-    "days_until": 8
+    "days_until": 7
   },
   "next_race_weather": {
     "circuit_id": "abu_dhabi",
     "date": "2026-12-06",
-    "t_max": 29.8,
-    "t_min": 19.5,
+    "t_max": 28.8,
+    "t_min": 18.5,
     "rain_prob": 0,
-    "wind_max": 13.7
+    "wind_max": 19
   },
   "real_driver_standings_2026": [
     {
@@ -3352,8 +3357,8 @@ window.F1_DATA = {
       "team_name": "Mercedes",
       "color": "#27F4D2",
       "number": 12,
-      "points": 402,
-      "wins": 9
+      "points": 427,
+      "wins": 10
     },
     {
       "position": 2,
@@ -3365,24 +3370,11 @@ window.F1_DATA = {
       "team_name": "Red Bull Racing",
       "color": "#3671C6",
       "number": 3,
-      "points": 304,
+      "points": 316,
       "wins": 4
     },
     {
       "position": 3,
-      "driver_id": "hamilton",
-      "name": "Lewis Hamilton",
-      "short": "HAM",
-      "constructor_id": "ferrari",
-      "team": "ferrari",
-      "team_name": "Ferrari",
-      "color": "#E8002D",
-      "number": 44,
-      "points": 267,
-      "wins": 1
-    },
-    {
-      "position": 4,
       "driver_id": "russell",
       "name": "George Russell",
       "short": "RUS",
@@ -3391,8 +3383,21 @@ window.F1_DATA = {
       "team_name": "Mercedes",
       "color": "#27F4D2",
       "number": 63,
-      "points": 264,
+      "points": 282,
       "wins": 3
+    },
+    {
+      "position": 4,
+      "driver_id": "hamilton",
+      "name": "Lewis Hamilton",
+      "short": "HAM",
+      "constructor_id": "ferrari",
+      "team": "ferrari",
+      "team_name": "Ferrari",
+      "color": "#E8002D",
+      "number": 44,
+      "points": 275,
+      "wins": 1
     },
     {
       "position": 5,
@@ -3404,7 +3409,7 @@ window.F1_DATA = {
       "team_name": "McLaren",
       "color": "#FF8000",
       "number": 1,
-      "points": 264,
+      "points": 274,
       "wins": 3
     },
     {
@@ -3417,7 +3422,7 @@ window.F1_DATA = {
       "team_name": "Ferrari",
       "color": "#E8002D",
       "number": 16,
-      "points": 250,
+      "points": 256,
       "wins": 1
     },
     {
@@ -3430,7 +3435,7 @@ window.F1_DATA = {
       "team_name": "McLaren",
       "color": "#FF8000",
       "number": 81,
-      "points": 167,
+      "points": 182,
       "wins": 0
     },
     {
@@ -3443,7 +3448,7 @@ window.F1_DATA = {
       "team_name": "Red Bull Racing",
       "color": "#3671C6",
       "number": 6,
-      "points": 122,
+      "points": 126,
       "wins": 0
     },
     {
@@ -3456,7 +3461,7 @@ window.F1_DATA = {
       "team_name": "Racing Bulls",
       "color": "#6692FF",
       "number": 30,
-      "points": 89,
+      "points": 91,
       "wins": 0
     },
     {
@@ -3521,7 +3526,7 @@ window.F1_DATA = {
       "team_name": "Audi",
       "color": "#00E701",
       "number": 5,
-      "points": 14,
+      "points": 15,
       "wins": 0
     },
     {
@@ -3672,31 +3677,31 @@ window.F1_DATA = {
     {
       "position": 1,
       "constructor_id": "mercedes",
-      "points": 666,
-      "wins": 12
+      "points": 709,
+      "wins": 13
     },
     {
       "position": 2,
       "constructor_id": "ferrari",
-      "points": 517,
+      "points": 531,
       "wins": 2
     },
     {
       "position": 3,
       "constructor_id": "red_bull",
-      "points": 440,
+      "points": 456,
       "wins": 4
     },
     {
       "position": 4,
       "constructor_id": "mclaren",
-      "points": 431,
+      "points": 456,
       "wins": 3
     },
     {
       "position": 5,
       "constructor_id": "rb",
-      "points": 114,
+      "points": 116,
       "wins": 0
     },
     {
@@ -3714,7 +3719,7 @@ window.F1_DATA = {
     {
       "position": 8,
       "constructor_id": "audi",
-      "points": 28,
+      "points": 29,
       "wins": 0
     },
     {
@@ -5791,6 +5796,104 @@ window.F1_DATA = {
           "points": 1,
           "status": "Finished",
           "time_or_gap": "+17.554",
+          "fastest_lap": false
+        }
+      ]
+    },
+    {
+      "round": 22,
+      "name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "circuit_id": "qatar",
+      "results": [
+        {
+          "position": 1,
+          "driver_id": "antonelli",
+          "constructor_id": "mercedes",
+          "points": 25,
+          "status": "Finished",
+          "time_or_gap": "1:23:58.209",
+          "fastest_lap": true
+        },
+        {
+          "position": 2,
+          "driver_id": "russell",
+          "constructor_id": "mercedes",
+          "points": 18,
+          "status": "Finished",
+          "time_or_gap": "+31.476",
+          "fastest_lap": false
+        },
+        {
+          "position": 3,
+          "driver_id": "piastri",
+          "constructor_id": "mclaren",
+          "points": 15,
+          "status": "Finished",
+          "time_or_gap": "+33.017",
+          "fastest_lap": false
+        },
+        {
+          "position": 4,
+          "driver_id": "max_verstappen",
+          "constructor_id": "red_bull",
+          "points": 12,
+          "status": "Finished",
+          "time_or_gap": "+34.254",
+          "fastest_lap": false
+        },
+        {
+          "position": 5,
+          "driver_id": "norris",
+          "constructor_id": "mclaren",
+          "points": 10,
+          "status": "Finished",
+          "time_or_gap": "+39.131",
+          "fastest_lap": false
+        },
+        {
+          "position": 6,
+          "driver_id": "hamilton",
+          "constructor_id": "ferrari",
+          "points": 8,
+          "status": "Finished",
+          "time_or_gap": "+57.518",
+          "fastest_lap": false
+        },
+        {
+          "position": 7,
+          "driver_id": "leclerc",
+          "constructor_id": "ferrari",
+          "points": 6,
+          "status": "Finished",
+          "time_or_gap": "+58.001",
+          "fastest_lap": false
+        },
+        {
+          "position": 8,
+          "driver_id": "hadjar",
+          "constructor_id": "red_bull",
+          "points": 4,
+          "status": "Finished",
+          "time_or_gap": "+59.323",
+          "fastest_lap": false
+        },
+        {
+          "position": 9,
+          "driver_id": "lawson",
+          "constructor_id": "rb",
+          "points": 2,
+          "status": "Lapped",
+          "time_or_gap": "+22.479",
+          "fastest_lap": false
+        },
+        {
+          "position": 10,
+          "driver_id": "bortoleto",
+          "constructor_id": "audi",
+          "points": 1,
+          "status": "Lapped",
+          "time_or_gap": "+27.015",
           "fastest_lap": false
         }
       ]
@@ -20485,6 +20588,671 @@ window.F1_DATA = {
           }
         ]
       }
+    },
+    "22": {
+      "session_key": 11428,
+      "pit_stops": {
+        "stroll": [
+          {
+            "lap": 8,
+            "duration": 38.5
+          },
+          {
+            "lap": 24,
+            "duration": 79.01
+          }
+        ],
+        "bortoleto": [
+          {
+            "lap": 9,
+            "duration": 27.82
+          },
+          {
+            "lap": 30,
+            "duration": 30.79
+          }
+        ],
+        "bottas": [
+          {
+            "lap": 9,
+            "duration": 30.44
+          },
+          {
+            "lap": 30,
+            "duration": 28.75
+          }
+        ],
+        "hulkenberg": [
+          {
+            "lap": 10,
+            "duration": 27.92
+          },
+          {
+            "lap": 37,
+            "duration": 28.05
+          }
+        ],
+        "russell": [
+          {
+            "lap": 11,
+            "duration": 28.95
+          },
+          {
+            "lap": 34,
+            "duration": 35.9
+          }
+        ],
+        "antonelli": [
+          {
+            "lap": 11,
+            "duration": 34.21
+          },
+          {
+            "lap": 35,
+            "duration": 27.95
+          }
+        ],
+        "piastri": [
+          {
+            "lap": 11,
+            "duration": 28.3
+          },
+          {
+            "lap": 33,
+            "duration": 28.12
+          }
+        ],
+        "max_verstappen": [
+          {
+            "lap": 11,
+            "duration": 28.59
+          },
+          {
+            "lap": 31,
+            "duration": 28.29
+          }
+        ],
+        "norris": [
+          {
+            "lap": 11,
+            "duration": 28.25
+          },
+          {
+            "lap": 38,
+            "duration": 27.88
+          }
+        ],
+        "hadjar": [
+          {
+            "lap": 11,
+            "duration": 40.62
+          },
+          {
+            "lap": 31,
+            "duration": 31.18
+          }
+        ],
+        "sainz": [
+          {
+            "lap": 11,
+            "duration": 28.48
+          },
+          {
+            "lap": 31,
+            "duration": 28.55
+          }
+        ],
+        "bearman": [
+          {
+            "lap": 13,
+            "duration": 28.64
+          },
+          {
+            "lap": 31,
+            "duration": 28.65
+          }
+        ],
+        "gasly": [
+          {
+            "lap": 14,
+            "duration": 28.85
+          },
+          {
+            "lap": 41,
+            "duration": 29.38
+          }
+        ],
+        "leclerc": [
+          {
+            "lap": 15,
+            "duration": 38.07
+          },
+          {
+            "lap": 30,
+            "duration": 28.5
+          }
+        ],
+        "hamilton": [
+          {
+            "lap": 16,
+            "duration": 28.28
+          },
+          {
+            "lap": 37,
+            "duration": 28.29
+          }
+        ],
+        "lawson": [
+          {
+            "lap": 16,
+            "duration": 28.24
+          },
+          {
+            "lap": 31,
+            "duration": 28.64
+          }
+        ],
+        "albon": [
+          {
+            "lap": 16,
+            "duration": 28.05
+          },
+          {
+            "lap": 33,
+            "duration": 39.66
+          }
+        ],
+        "alonso": [
+          {
+            "lap": 18,
+            "duration": 28.5
+          }
+        ],
+        "perez": [
+          {
+            "lap": 21,
+            "duration": 29.46
+          },
+          {
+            "lap": 45,
+            "duration": 30.95
+          }
+        ],
+        "colapinto": [
+          {
+            "lap": 27,
+            "duration": 34.52
+          },
+          {
+            "lap": 46,
+            "duration": 28.63
+          }
+        ]
+      },
+      "stints": {
+        "stroll": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 8,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "MEDIUM",
+            "lap_start": 9,
+            "lap_end": 24,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 25,
+            "lap_end": 25,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "bortoleto": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 9,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 10,
+            "lap_end": 30,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "MEDIUM",
+            "lap_start": 31,
+            "lap_end": 56,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "bottas": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 9,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 10,
+            "lap_end": 30,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 31,
+            "lap_end": 54,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "hulkenberg": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 10,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 11,
+            "lap_end": 37,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "MEDIUM",
+            "lap_start": 38,
+            "lap_end": 56,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "russell": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 11,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 12,
+            "lap_end": 34,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 35,
+            "lap_end": 57,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "antonelli": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 11,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 12,
+            "lap_end": 35,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 36,
+            "lap_end": 57,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "piastri": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 11,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 12,
+            "lap_end": 33,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "MEDIUM",
+            "lap_start": 34,
+            "lap_end": 57,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "max_verstappen": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 11,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 12,
+            "lap_end": 31,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 32,
+            "lap_end": 57,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "norris": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 11,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 12,
+            "lap_end": 38,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "MEDIUM",
+            "lap_start": 39,
+            "lap_end": 57,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "hadjar": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 11,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 12,
+            "lap_end": 31,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 32,
+            "lap_end": 57,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "sainz": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 11,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 12,
+            "lap_end": 31,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 32,
+            "lap_end": 56,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "arvid_lindblad": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 12,
+            "tyre_age": 0,
+            "stint_number": 1
+          }
+        ],
+        "bearman": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 13,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "MEDIUM",
+            "lap_start": 14,
+            "lap_end": 31,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 32,
+            "lap_end": 56,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "gasly": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 14,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 15,
+            "lap_end": 41,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 42,
+            "lap_end": 56,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "leclerc": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 15,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 16,
+            "lap_end": 30,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 31,
+            "lap_end": 57,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "hamilton": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 16,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 17,
+            "lap_end": 37,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 38,
+            "lap_end": 57,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "lawson": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 16,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 17,
+            "lap_end": 31,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 32,
+            "lap_end": 56,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "albon": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 16,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 17,
+            "lap_end": 33,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 34,
+            "lap_end": 55,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "alonso": [
+          {
+            "compound": "MEDIUM",
+            "lap_start": 1,
+            "lap_end": 18,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "MEDIUM",
+            "lap_start": 19,
+            "lap_end": 34,
+            "tyre_age": 0,
+            "stint_number": 2
+          }
+        ],
+        "perez": [
+          {
+            "compound": "HARD",
+            "lap_start": 1,
+            "lap_end": 21,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 22,
+            "lap_end": 45,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "MEDIUM",
+            "lap_start": 46,
+            "lap_end": 55,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ],
+        "colapinto": [
+          {
+            "compound": "HARD",
+            "lap_start": 1,
+            "lap_end": 27,
+            "tyre_age": 0,
+            "stint_number": 1
+          },
+          {
+            "compound": "HARD",
+            "lap_start": 28,
+            "lap_end": 46,
+            "tyre_age": 0,
+            "stint_number": 2
+          },
+          {
+            "compound": "MEDIUM",
+            "lap_start": 47,
+            "lap_end": 56,
+            "tyre_age": 0,
+            "stint_number": 3
+          }
+        ]
+      }
     }
   },
   "driver_images": {
@@ -20594,57 +21362,57 @@ window.F1_DATA = {
   },
   "news": [
     {
-      "title": "What are the tyre strategy options for the Qatar Grand Prix?",
-      "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT",
+      "title": "All the key moments from the 2026 Qatar Grand Prix",
+      "url": "https://www.formula1.com/en/latest/article/qatar-lowdown-all-the-key-moments-as-antonelli-triumphs-while-russell-suffers-further-misfortune.1jjkYjXbWCCZLVAGxPCNXB",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "What To Watch For in the Qatar Grand Prix",
-      "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-qatar-grand-prix.4Y9LGig9uqFuTJv9MO8njE",
+      "title": "What the teams said – Race day in Qatar",
+      "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-qatar-2026.g6YbgxKkDW7Udph8h1Yti",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Wolff explains why Antonelli was unhappy after Qatar Qualifying",
-      "url": "https://www.formula1.com/en/latest/article/wolff-explains-why-antonelli-was-unhappy-after-qatar-gp-qualifying-as-russell-pole-merited.uq7afmkJsE6mxw2uAiY20",
+      "title": "Antonelli-Russell battle ‘too much of a 2016 reminder’ – Wolff",
+      "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "What the teams said – Qualifying in Qatar",
-      "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-qatar-2026.4edXRsCozPVWBb7op3mc7S",
+      "title": "Dunne takes victory and F2 championship lead in Qatar Feature Race",
+      "url": "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Lindblad reacts to Qatar Qualifying after outpacing a Ferrari",
-      "url": "https://www.formula1.com/en/latest/article/lindblad-explains-what-made-a-big-difference-after-outpacing-a-ferrari-in-qatar-qualifying.9OF0kZXvvc3VUjgjoT8Ji",
+      "title": "Racing Bulls drivers offer verdict on contact in Qatar GP",
+      "url": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Antonelli questions Mercedes’ Qualifying run plan in Qatar",
-      "url": "https://www.formula1.com/en/latest/article/why-did-you-send-me-first-antonelli-questions-mercedes-qualifying-run-plan-in-qatar.pxEMGQt1I1x0JFWI7YEhM",
+      "title": "Hamilton and Leclerc explain Qatar issues amid ‘painful’ run",
+      "url": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Mercedes 'in another category' in Qatar – Norris",
-      "url": "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV",
+      "title": "P3 in Qatar ‘definitely the best we could’ve done’ – Piastri",
+      "url": "https://www.formula1.com/en/latest/article/piastri-insists-p3-in-qatar-definitely-the-best-we-couldve-done-after-stressful-final-stint.2jUh2LYH3bXuBxH4axJpyJ",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Leclerc explains the ‘problem’ that impacted Qatar Qualifying",
-      "url": "https://www.formula1.com/en/latest/article/there-is-something-not-working-leclerc-explains-the-problem-that-impacted-his-qatar-qualifying.3pRfCOwi1D8Incz1sqMlWB",
+      "title": "Red Bull drivers detail damage caused to cars in Qatar GP",
+      "url": "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de",
       "image": null,
       "date": null,
       "tag": "F1 News"
@@ -20652,14 +21420,14 @@ window.F1_DATA = {
   ],
   "_health": {
     "live": "jolpica:22rounds",
-    "results": "jolpica:21races",
+    "results": "jolpica:22races",
     "news": "scraped:8",
-    "scrapedAt": "2026-11-29T07:05:26.025Z",
-    "openf1": "enriched:21races",
+    "scrapedAt": "2026-11-30T07:02:55.716Z",
+    "openf1": "enriched:22races",
     "bios": "jolpica:36",
     "circuits": "jolpica:24",
     "weather": "open-meteo",
-    "subrequests": 14
+    "subrequests": 13
   },
   "_sanity": {
     "drivers_full_grid": true,
@@ -20668,7 +21436,7 @@ window.F1_DATA = {
     "points_cap_ok": true,
     "champion_prob_ok": true,
     "prob_sum": 1,
-    "max_points": 417.9,
+    "max_points": 442.9,
     "passed": true
   },
   "circuit_paths": {
@@ -32831,6 +33599,614 @@ window.F1_DATA = {
       "closure": 0.006,
       "driver_number": 1,
       "lap": 50
+    },
+    "qatar": {
+      "points": [
+        [
+          -2993,
+          -3530
+        ],
+        [
+          -3223,
+          -3113
+        ],
+        [
+          -3482,
+          -2645
+        ],
+        [
+          -3639,
+          -2361
+        ],
+        [
+          -3978,
+          -1748
+        ],
+        [
+          -4201,
+          -1350
+        ],
+        [
+          -4419,
+          -967
+        ],
+        [
+          -4653,
+          -554
+        ],
+        [
+          -4985,
+          30
+        ],
+        [
+          -5200,
+          409
+        ],
+        [
+          -5499,
+          932
+        ],
+        [
+          -5711,
+          1286
+        ],
+        [
+          -6027,
+          1855
+        ],
+        [
+          -6166,
+          2159
+        ],
+        [
+          -6244,
+          2390
+        ],
+        [
+          -6242,
+          2787
+        ],
+        [
+          -6003,
+          3095
+        ],
+        [
+          -5851,
+          3172
+        ],
+        [
+          -5641,
+          3207
+        ],
+        [
+          -5408,
+          3168
+        ],
+        [
+          -4936,
+          2902
+        ],
+        [
+          -4701,
+          2745
+        ],
+        [
+          -4546,
+          2643
+        ],
+        [
+          -4357,
+          2520
+        ],
+        [
+          -4025,
+          2311
+        ],
+        [
+          -3810,
+          2213
+        ],
+        [
+          -3578,
+          2193
+        ],
+        [
+          -3420,
+          2234
+        ],
+        [
+          -3150,
+          2442
+        ],
+        [
+          -3061,
+          2607
+        ],
+        [
+          -3016,
+          2866
+        ],
+        [
+          -3018,
+          3119
+        ],
+        [
+          -3031,
+          3598
+        ],
+        [
+          -3038,
+          3974
+        ],
+        [
+          -2995,
+          4351
+        ],
+        [
+          -2892,
+          4614
+        ],
+        [
+          -2494,
+          5149
+        ],
+        [
+          -2250,
+          5416
+        ],
+        [
+          -1802,
+          5910
+        ],
+        [
+          -1607,
+          6126
+        ],
+        [
+          -1202,
+          6574
+        ],
+        [
+          -862,
+          6948
+        ],
+        [
+          -577,
+          7232
+        ],
+        [
+          -353,
+          7328
+        ],
+        [
+          -6,
+          7311
+        ],
+        [
+          144,
+          7255
+        ],
+        [
+          354,
+          7115
+        ],
+        [
+          498,
+          6990
+        ],
+        [
+          856,
+          6569
+        ],
+        [
+          938,
+          6325
+        ],
+        [
+          909,
+          5929
+        ],
+        [
+          773,
+          5740
+        ],
+        [
+          552,
+          5526
+        ],
+        [
+          302,
+          5285
+        ],
+        [
+          45,
+          5031
+        ],
+        [
+          -158,
+          4807
+        ],
+        [
+          -450,
+          4464
+        ],
+        [
+          -551,
+          4309
+        ],
+        [
+          -632,
+          4119
+        ],
+        [
+          -638,
+          4007
+        ],
+        [
+          -521,
+          3831
+        ],
+        [
+          -402,
+          3787
+        ],
+        [
+          -296,
+          3784
+        ],
+        [
+          -142,
+          3812
+        ],
+        [
+          129,
+          3909
+        ],
+        [
+          348,
+          3995
+        ],
+        [
+          586,
+          4090
+        ],
+        [
+          849,
+          4203
+        ],
+        [
+          1167,
+          4352
+        ],
+        [
+          1419,
+          4470
+        ],
+        [
+          1848,
+          4657
+        ],
+        [
+          2125,
+          4773
+        ],
+        [
+          2594,
+          4872
+        ],
+        [
+          2827,
+          4808
+        ],
+        [
+          3051,
+          4635
+        ],
+        [
+          3152,
+          4477
+        ],
+        [
+          3202,
+          4284
+        ],
+        [
+          3192,
+          4119
+        ],
+        [
+          3109,
+          3916
+        ],
+        [
+          2877,
+          3673
+        ],
+        [
+          2681,
+          3477
+        ],
+        [
+          2407,
+          3110
+        ],
+        [
+          2282,
+          2894
+        ],
+        [
+          2044,
+          2309
+        ],
+        [
+          1969,
+          2041
+        ],
+        [
+          1828,
+          1772
+        ],
+        [
+          1628,
+          1585
+        ],
+        [
+          1066,
+          1395
+        ],
+        [
+          826,
+          1347
+        ],
+        [
+          547,
+          1299
+        ],
+        [
+          340,
+          1258
+        ],
+        [
+          -26,
+          1101
+        ],
+        [
+          -157,
+          896
+        ],
+        [
+          -190,
+          767
+        ],
+        [
+          -163,
+          534
+        ],
+        [
+          28,
+          259
+        ],
+        [
+          239,
+          43
+        ],
+        [
+          529,
+          -177
+        ],
+        [
+          746,
+          -313
+        ],
+        [
+          1164,
+          -514
+        ],
+        [
+          1473,
+          -620
+        ],
+        [
+          1896,
+          -712
+        ],
+        [
+          2238,
+          -738
+        ],
+        [
+          2768,
+          -724
+        ],
+        [
+          3161,
+          -684
+        ],
+        [
+          3492,
+          -646
+        ],
+        [
+          4035,
+          -582
+        ],
+        [
+          4536,
+          -507
+        ],
+        [
+          4908,
+          -498
+        ],
+        [
+          5300,
+          -616
+        ],
+        [
+          5591,
+          -829
+        ],
+        [
+          5849,
+          -1158
+        ],
+        [
+          6033,
+          -1490
+        ],
+        [
+          6190,
+          -1841
+        ],
+        [
+          6245,
+          -2297
+        ],
+        [
+          6079,
+          -2732
+        ],
+        [
+          5927,
+          -2977
+        ],
+        [
+          5746,
+          -3237
+        ],
+        [
+          5500,
+          -3591
+        ],
+        [
+          5222,
+          -3853
+        ],
+        [
+          4820,
+          -3934
+        ],
+        [
+          4349,
+          -3865
+        ],
+        [
+          4085,
+          -3805
+        ],
+        [
+          3364,
+          -3643
+        ],
+        [
+          3188,
+          -3607
+        ],
+        [
+          2614,
+          -3504
+        ],
+        [
+          2258,
+          -3487
+        ],
+        [
+          1886,
+          -3656
+        ],
+        [
+          1679,
+          -3895
+        ],
+        [
+          1498,
+          -4206
+        ],
+        [
+          1357,
+          -4502
+        ],
+        [
+          1064,
+          -5142
+        ],
+        [
+          960,
+          -5365
+        ],
+        [
+          777,
+          -5734
+        ],
+        [
+          628,
+          -6025
+        ],
+        [
+          351,
+          -6553
+        ],
+        [
+          212,
+          -6806
+        ],
+        [
+          81,
+          -7018
+        ],
+        [
+          -58,
+          -7177
+        ],
+        [
+          -346,
+          -7321
+        ],
+        [
+          -560,
+          -7328
+        ],
+        [
+          -749,
+          -7276
+        ],
+        [
+          -991,
+          -7103
+        ],
+        [
+          -1406,
+          -6409
+        ],
+        [
+          -1508,
+          -6220
+        ],
+        [
+          -1743,
+          -5793
+        ],
+        [
+          -1869,
+          -5565
+        ],
+        [
+          -2151,
+          -5059
+        ],
+        [
+          -2416,
+          -4578
+        ],
+        [
+          -2809,
+          -3863
+        ]
+      ],
+      "length": 14656,
+      "closure": 0.026,
+      "driver_number": 1,
+      "lap": 41
     }
   },
   "race_classification_2026": {
@@ -38903,6 +40279,244 @@ window.F1_DATA = {
         {
           "driver_id": "bearman",
           "position": null
+        }
+      ]
+    },
+    "22": {
+      "circuit_id": "qatar",
+      "race": [
+        {
+          "driver_id": "antonelli",
+          "position": 1,
+          "points": 25,
+          "laps": 57,
+          "status": "F"
+        },
+        {
+          "driver_id": "russell",
+          "position": 2,
+          "points": 18,
+          "laps": 57,
+          "status": "F"
+        },
+        {
+          "driver_id": "piastri",
+          "position": 3,
+          "points": 15,
+          "laps": 57,
+          "status": "F"
+        },
+        {
+          "driver_id": "max_verstappen",
+          "position": 4,
+          "points": 12,
+          "laps": 57,
+          "status": "F"
+        },
+        {
+          "driver_id": "norris",
+          "position": 5,
+          "points": 10,
+          "laps": 57,
+          "status": "F"
+        },
+        {
+          "driver_id": "hamilton",
+          "position": 6,
+          "points": 8,
+          "laps": 57,
+          "status": "F"
+        },
+        {
+          "driver_id": "leclerc",
+          "position": 7,
+          "points": 6,
+          "laps": 57,
+          "status": "F"
+        },
+        {
+          "driver_id": "hadjar",
+          "position": 8,
+          "points": 4,
+          "laps": 57,
+          "status": "F"
+        },
+        {
+          "driver_id": "lawson",
+          "position": 9,
+          "points": 2,
+          "laps": 56,
+          "status": "F"
+        },
+        {
+          "driver_id": "bortoleto",
+          "position": 10,
+          "points": 1,
+          "laps": 56,
+          "status": "F"
+        },
+        {
+          "driver_id": "bearman",
+          "position": 11,
+          "points": 0,
+          "laps": 56,
+          "status": "F"
+        },
+        {
+          "driver_id": "hulkenberg",
+          "position": 12,
+          "points": 0,
+          "laps": 56,
+          "status": "F"
+        },
+        {
+          "driver_id": "colapinto",
+          "position": 13,
+          "points": 0,
+          "laps": 56,
+          "status": "F"
+        },
+        {
+          "driver_id": "gasly",
+          "position": 14,
+          "points": 0,
+          "laps": 56,
+          "status": "F"
+        },
+        {
+          "driver_id": "sainz",
+          "position": 15,
+          "points": 0,
+          "laps": 56,
+          "status": "F"
+        },
+        {
+          "driver_id": "albon",
+          "position": 17,
+          "points": 0,
+          "laps": 55,
+          "status": "F"
+        },
+        {
+          "driver_id": "perez",
+          "position": 18,
+          "points": 0,
+          "laps": 55,
+          "status": "F"
+        },
+        {
+          "driver_id": "bottas",
+          "position": 19,
+          "points": 0,
+          "laps": 54,
+          "status": "F"
+        },
+        {
+          "driver_id": "alonso",
+          "position": null,
+          "points": 0,
+          "laps": 34,
+          "status": "DNF"
+        },
+        {
+          "driver_id": "stroll",
+          "position": null,
+          "points": 0,
+          "laps": 25,
+          "status": "DNF"
+        },
+        {
+          "driver_id": "arvid_lindblad",
+          "position": null,
+          "points": 0,
+          "laps": 12,
+          "status": "DNF"
+        }
+      ],
+      "qualifying": [
+        {
+          "driver_id": "russell",
+          "position": 1
+        },
+        {
+          "driver_id": "antonelli",
+          "position": 2
+        },
+        {
+          "driver_id": "norris",
+          "position": 3
+        },
+        {
+          "driver_id": "piastri",
+          "position": 4
+        },
+        {
+          "driver_id": "hadjar",
+          "position": 5
+        },
+        {
+          "driver_id": "max_verstappen",
+          "position": 6
+        },
+        {
+          "driver_id": "leclerc",
+          "position": 7
+        },
+        {
+          "driver_id": "arvid_lindblad",
+          "position": 8
+        },
+        {
+          "driver_id": "hamilton",
+          "position": 9
+        },
+        {
+          "driver_id": "lawson",
+          "position": 10
+        },
+        {
+          "driver_id": "bearman",
+          "position": 11
+        },
+        {
+          "driver_id": "gasly",
+          "position": 12
+        },
+        {
+          "driver_id": "bortoleto",
+          "position": 13
+        },
+        {
+          "driver_id": "colapinto",
+          "position": 14
+        },
+        {
+          "driver_id": "hulkenberg",
+          "position": 16
+        },
+        {
+          "driver_id": "sainz",
+          "position": 17
+        },
+        {
+          "driver_id": "albon",
+          "position": 18
+        },
+        {
+          "driver_id": "alonso",
+          "position": 19
+        },
+        {
+          "driver_id": "stroll",
+          "position": 20
+        },
+        {
+          "driver_id": "bottas",
+          "position": 21
+        },
+        {
+          "driver_id": "perez",
+          "position": 22
         }
       ]
     }
