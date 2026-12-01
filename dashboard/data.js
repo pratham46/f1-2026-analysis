@@ -2,7 +2,7 @@
 // Source: cloudflare/worker assemble() — regenerate with: npm run seed.
 // The live dashboard prefers the Worker /api/data; this is the fallback when offline.
 window.F1_DATA = {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "model": "js-weighted-montecarlo-v2",
   "model_cv_mae": 2.71,
   "seasons_used": [
@@ -3336,15 +3336,15 @@ window.F1_DATA = {
     "name": "Abu Dhabi GP",
     "date": "2026-12-06",
     "circuit_id": "abu_dhabi",
-    "days_until": 7
+    "days_until": 6
   },
   "next_race_weather": {
     "circuit_id": "abu_dhabi",
     "date": "2026-12-06",
-    "t_max": 28.8,
-    "t_min": 18.5,
+    "t_max": 28.4,
+    "t_min": 21.3,
     "rain_prob": 0,
-    "wind_max": 19
+    "wind_max": 23.4
   },
   "real_driver_standings_2026": [
     {
@@ -21362,57 +21362,57 @@ window.F1_DATA = {
   },
   "news": [
     {
-      "title": "All the key moments from the 2026 Qatar Grand Prix",
-      "url": "https://www.formula1.com/en/latest/article/qatar-lowdown-all-the-key-moments-as-antonelli-triumphs-while-russell-suffers-further-misfortune.1jjkYjXbWCCZLVAGxPCNXB",
+      "title": "4 Winners and 5 Losers from Qatar",
+      "url": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-qatar.4SeGaRlUY7Hm9vlTLb00rZ",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "What the teams said – Race day in Qatar",
-      "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-qatar-2026.g6YbgxKkDW7Udph8h1Yti",
+      "title": "Abu Dhabi Grand Prix betting guide and latest odds",
+      "url": "https://www.formula1.com/en/latest/article/abu-dhabi-grand-prix-race-betting-guide-and-what-the-markets-expect-to-happen.5cVqfn5u9fwY0XfTKhOkAR",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Antonelli-Russell battle ‘too much of a 2016 reminder’ – Wolff",
-      "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr",
+      "title": "The head-to-head battles to watch closely in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/the-head-to-head-betting-battles-to-watch-closely-at-the-abu-dhabi-grand-prix.3lNFWsYkCuGsj9ryUhLbcM",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Dunne takes victory and F2 championship lead in Qatar Feature Race",
-      "url": "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn",
+      "title": "5 betting lessons after Antonelli wins in Qatar",
+      "url": "https://www.formula1.com/en/latest/article/5-key-betting-lessons-after-kimi-antonelli-wins-the-qatar-grand-prix.2cQcvKwbZ5W8B647WwaPr1",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Racing Bulls drivers offer verdict on contact in Qatar GP",
-      "url": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o",
+      "title": "Bortoleto hopeful for Audi in championship after Qatar point",
+      "url": "https://www.formula1.com/en/latest/article/we-did-everything-we-could-bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Hamilton and Leclerc explain Qatar issues amid ‘painful’ run",
-      "url": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc",
+      "title": "Qatar GP 'was far worse than we thought' for Alpine",
+      "url": "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "P3 in Qatar ‘definitely the best we could’ve done’ – Piastri",
-      "url": "https://www.formula1.com/en/latest/article/piastri-insists-p3-in-qatar-definitely-the-best-we-couldve-done-after-stressful-final-stint.2jUh2LYH3bXuBxH4axJpyJ",
+      "title": "Why Bearman believes Haas ‘threw away’ chance for Qatar points",
+      "url": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Red Bull drivers detail damage caused to cars in Qatar GP",
-      "url": "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de",
+      "title": "How an 'unfortunate sequence' hindered Red Bull in Qatar",
+      "url": "https://www.formula1.com/en/latest/article/an-unfortunate-sequence-mekies-clarifies-how-friendly-fire-from-hadjar-compromised-verstappens-race-in-qatar.6FXQdF8JzPNNbJwlEBjsOK",
       "image": null,
       "date": null,
       "tag": "F1 News"
@@ -21422,12 +21422,12 @@ window.F1_DATA = {
     "live": "jolpica:22rounds",
     "results": "jolpica:22races",
     "news": "scraped:8",
-    "scrapedAt": "2026-11-30T07:02:55.716Z",
+    "scrapedAt": "2026-12-01T07:10:32.285Z",
     "openf1": "enriched:22races",
     "bios": "jolpica:36",
     "circuits": "jolpica:24",
     "weather": "open-meteo",
-    "subrequests": 13
+    "subrequests": 11
   },
   "_sanity": {
     "drivers_full_grid": true,
