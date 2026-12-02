@@ -2,7 +2,7 @@
 // Source: cloudflare/worker assemble() — regenerate with: npm run seed.
 // The live dashboard prefers the Worker /api/data; this is the fallback when offline.
 window.F1_DATA = {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "model": "js-weighted-montecarlo-v2",
   "model_cv_mae": 2.71,
   "seasons_used": [
@@ -3336,15 +3336,15 @@ window.F1_DATA = {
     "name": "Abu Dhabi GP",
     "date": "2026-12-06",
     "circuit_id": "abu_dhabi",
-    "days_until": 6
+    "days_until": 5
   },
   "next_race_weather": {
     "circuit_id": "abu_dhabi",
     "date": "2026-12-06",
-    "t_max": 28.4,
-    "t_min": 21.3,
+    "t_max": 28.7,
+    "t_min": 20.9,
     "rain_prob": 0,
-    "wind_max": 23.4
+    "wind_max": 20.3
   },
   "real_driver_standings_2026": [
     {
@@ -21362,57 +21362,57 @@ window.F1_DATA = {
   },
   "news": [
     {
-      "title": "4 Winners and 5 Losers from Qatar",
-      "url": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-qatar.4SeGaRlUY7Hm9vlTLb00rZ",
+      "title": "The 5 drivers to back in Qualifying in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-qualify-fastest-in-abu-dhabi.tUIp2YekalE5Y1oEOsaxk",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Abu Dhabi Grand Prix betting guide and latest odds",
-      "url": "https://www.formula1.com/en/latest/article/abu-dhabi-grand-prix-race-betting-guide-and-what-the-markets-expect-to-happen.5cVqfn5u9fwY0XfTKhOkAR",
+      "title": "The 5 drivers most likely to win in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/the-5-drivers-most-likely-to-win-the-abu-dhabi-grand-prix-according-to-the-betting-markets.5hDRHzIBhkz1oEoyKM5Jbx",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "The head-to-head battles to watch closely in Abu Dhabi",
-      "url": "https://www.formula1.com/en/latest/article/the-head-to-head-betting-battles-to-watch-closely-at-the-abu-dhabi-grand-prix.3lNFWsYkCuGsj9ryUhLbcM",
+      "title": "What time is the 2026 Abu Dhabi GP and how can I watch it?",
+      "url": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "5 betting lessons after Antonelli wins in Qatar",
-      "url": "https://www.formula1.com/en/latest/article/5-key-betting-lessons-after-kimi-antonelli-wins-the-qatar-grand-prix.2cQcvKwbZ5W8B647WwaPr1",
+      "title": "Was Antonelli’s offer to give up Qatar win for Russell genuine?",
+      "url": "https://www.formula1.com/en/latest/article/was-antonellis-offer-to-give-up-qatar-win-for-russell-genuine.1nSmW55966lY1BdnEYxB3i",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Bortoleto hopeful for Audi in championship after Qatar point",
-      "url": "https://www.formula1.com/en/latest/article/we-did-everything-we-could-bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh",
+      "title": "5 unusual ways an F1 driver missed out on victory",
+      "url": "https://www.formula1.com/en/latest/article/from-a-loose-camera-to-flicking-the-wrong-switch-5-unusual-ways-an-f1-driver-missed-out-on-victory.7KTTXuirHDh4urjwmMCJj7",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Qatar GP 'was far worse than we thought' for Alpine",
-      "url": "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl",
+      "title": "Who impressed our Power Rankings judges in Qatar?",
+      "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-qatar-grand-prix.euUJIu3n1810LRSSasEhp",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Why Bearman believes Haas ‘threw away’ chance for Qatar points",
-      "url": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW",
+      "title": "How Mercedes mastered the extreme variety of track conditions",
+      "url": "https://www.formula1.com/en/latest/article/tech-weekly-how-mercedes-have-mastered-the-extreme-variety-of-track-conditions.75Hr1Yzy3BqV2oWxtPDBCi",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "How an 'unfortunate sequence' hindered Red Bull in Qatar",
-      "url": "https://www.formula1.com/en/latest/article/an-unfortunate-sequence-mekies-clarifies-how-friendly-fire-from-hadjar-compromised-verstappens-race-in-qatar.6FXQdF8JzPNNbJwlEBjsOK",
+      "title": "F1 drivers who won at least 10 Grands Prix in a single season",
+      "url": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc",
       "image": null,
       "date": null,
       "tag": "F1 News"
@@ -21422,7 +21422,7 @@ window.F1_DATA = {
     "live": "jolpica:22rounds",
     "results": "jolpica:22races",
     "news": "scraped:8",
-    "scrapedAt": "2026-12-01T07:10:32.285Z",
+    "scrapedAt": "2026-12-02T07:08:06.756Z",
     "openf1": "enriched:22races",
     "bios": "jolpica:36",
     "circuits": "jolpica:24",
