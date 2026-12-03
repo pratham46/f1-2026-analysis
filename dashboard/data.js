@@ -2,7 +2,7 @@
 // Source: cloudflare/worker assemble() — regenerate with: npm run seed.
 // The live dashboard prefers the Worker /api/data; this is the fallback when offline.
 window.F1_DATA = {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "model": "js-weighted-montecarlo-v2",
   "model_cv_mae": 2.71,
   "seasons_used": [
@@ -3336,15 +3336,15 @@ window.F1_DATA = {
     "name": "Abu Dhabi GP",
     "date": "2026-12-06",
     "circuit_id": "abu_dhabi",
-    "days_until": 5
+    "days_until": 4
   },
   "next_race_weather": {
     "circuit_id": "abu_dhabi",
     "date": "2026-12-06",
-    "t_max": 28.7,
-    "t_min": 20.9,
+    "t_max": 27.6,
+    "t_min": 18,
     "rain_prob": 0,
-    "wind_max": 20.3
+    "wind_max": 14.9
   },
   "real_driver_standings_2026": [
     {
@@ -21362,57 +21362,57 @@ window.F1_DATA = {
   },
   "news": [
     {
-      "title": "The 5 drivers to back in Qualifying in Abu Dhabi",
-      "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-qualify-fastest-in-abu-dhabi.tUIp2YekalE5Y1oEOsaxk",
+      "title": "Verstappen to race at Daytona 24 Hours in 2027",
+      "url": "https://www.formula1.com/en/latest/article/verstappen-to-race-at-daytona-24-hours-in-2027-aboard-mercedes-gt3.1wEpAl0aqQJ6J6d1y31a7e",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "The 5 drivers most likely to win in Abu Dhabi",
-      "url": "https://www.formula1.com/en/latest/article/the-5-drivers-most-likely-to-win-the-abu-dhabi-grand-prix-according-to-the-betting-markets.5hDRHzIBhkz1oEoyKM5Jbx",
+      "title": "How F1 drivers and strategists tackle the Abu Dhabi Grand Prix",
+      "url": "https://www.formula1.com/en/latest/article/the-risk-perspective-how-f1-drivers-engineers-and-strategists-tackle-the-abu-dhabi-grand-prix.7FiKwkE7oWSAx3fqwdzDUZ",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "What time is the 2026 Abu Dhabi GP and how can I watch it?",
-      "url": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7",
+      "title": "What’s still at stake at the season finale in Abu Dhabi?",
+      "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Was Antonelli’s offer to give up Qatar win for Russell genuine?",
-      "url": "https://www.formula1.com/en/latest/article/was-antonellis-offer-to-give-up-qatar-win-for-russell-genuine.1nSmW55966lY1BdnEYxB3i",
+      "title": "Alonso has 'more hope now' with Aston Martin and Honda",
+      "url": "https://www.formula1.com/en/latest/article/i-have-more-hope-now-alonso-on-why-he-believes-aston-martin-and-honda-can-turn-their-fortunes-around.4cVMnfMaWaV1hG6GAQUrsO",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "5 unusual ways an F1 driver missed out on victory",
-      "url": "https://www.formula1.com/en/latest/article/from-a-loose-camera-to-flicking-the-wrong-switch-5-unusual-ways-an-f1-driver-missed-out-on-victory.7KTTXuirHDh4urjwmMCJj7",
+      "title": "5 storylines we're excited about ahead of the Abu Dhabi GP",
+      "url": "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Who impressed our Power Rankings judges in Qatar?",
-      "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-qatar-grand-prix.euUJIu3n1810LRSSasEhp",
+      "title": "What tyres will the teams have for the Abu Dhabi Grand Prix?",
+      "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "How Mercedes mastered the extreme variety of track conditions",
-      "url": "https://www.formula1.com/en/latest/article/tech-weekly-how-mercedes-have-mastered-the-extreme-variety-of-track-conditions.75Hr1Yzy3BqV2oWxtPDBCi",
+      "title": "What is the weather forecast for the Abu Dhabi Grand Prix?",
+      "url": "https://www.formula1.com/en/latest/article/what-is-the-weather-forecast-for-the-2026-abu-dhabi-grand-prix.7qCffDhaIvrG4aZCJekQOT",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "F1 drivers who won at least 10 Grands Prix in a single season",
-      "url": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc",
+      "title": "How to stream the 2026 Abu Dhabi Grand Prix on F1 TV Premium",
+      "url": "https://www.formula1.com/en/latest/article/how-to-stream-the-formula-1-2026-abu-dhabi-grand-prix-on-f1-tv-premium.7LHc1zWGr0nP9nsgG3Iz97",
       "image": null,
       "date": null,
       "tag": "F1 News"
@@ -21422,7 +21422,7 @@ window.F1_DATA = {
     "live": "jolpica:22rounds",
     "results": "jolpica:22races",
     "news": "scraped:8",
-    "scrapedAt": "2026-12-02T07:08:06.756Z",
+    "scrapedAt": "2026-12-03T07:03:51.355Z",
     "openf1": "enriched:22races",
     "bios": "jolpica:36",
     "circuits": "jolpica:24",
