@@ -2,7 +2,7 @@
 // Source: cloudflare/worker assemble() — regenerate with: npm run seed.
 // The live dashboard prefers the Worker /api/data; this is the fallback when offline.
 window.F1_DATA = {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "model": "js-weighted-montecarlo-v2",
   "model_cv_mae": 2.71,
   "seasons_used": [
@@ -3336,15 +3336,15 @@ window.F1_DATA = {
     "name": "Abu Dhabi GP",
     "date": "2026-12-06",
     "circuit_id": "abu_dhabi",
-    "days_until": 4
+    "days_until": 3
   },
   "next_race_weather": {
     "circuit_id": "abu_dhabi",
     "date": "2026-12-06",
-    "t_max": 27.6,
+    "t_max": 27.5,
     "t_min": 18,
     "rain_prob": 0,
-    "wind_max": 14.9
+    "wind_max": 15.4
   },
   "real_driver_standings_2026": [
     {
@@ -21362,57 +21362,57 @@ window.F1_DATA = {
   },
   "news": [
     {
-      "title": "Verstappen to race at Daytona 24 Hours in 2027",
-      "url": "https://www.formula1.com/en/latest/article/verstappen-to-race-at-daytona-24-hours-in-2027-aboard-mercedes-gt3.1wEpAl0aqQJ6J6d1y31a7e",
+      "title": "The state of play in F2 as title-deciding weekend awaits",
+      "url": "https://www.formula1.com/en/latest/article/the-state-of-play-in-f2-as-title-deciding-abu-dhabi-weekend-awaits.1E5WTqCbAguTwOMaiGrFAU",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "How F1 drivers and strategists tackle the Abu Dhabi Grand Prix",
-      "url": "https://www.formula1.com/en/latest/article/the-risk-perspective-how-f1-drivers-engineers-and-strategists-tackle-the-abu-dhabi-grand-prix.7FiKwkE7oWSAx3fqwdzDUZ",
+      "title": "Inside the F1 drivers' end-of-season dinner",
+      "url": "https://www.formula1.com/en/latest/article/inside-the-f1-drivers-dinner-that-became-a-season-ending-tradition-from-lewis-hamiltons-idea-to-george-russell-being-pranked.2r4TH6PIj8CC7I1ykWY2Rk",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "What’s still at stake at the season finale in Abu Dhabi?",
-      "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP",
+      "title": "All the stories that got the Abu Dhabi paddock talking",
+      "url": "https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-abu-dhabi-paddock-talking.36GggklnmQf0MbGE3T8d0D",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Alonso has 'more hope now' with Aston Martin and Honda",
-      "url": "https://www.formula1.com/en/latest/article/i-have-more-hope-now-alonso-on-why-he-believes-aston-martin-and-honda-can-turn-their-fortunes-around.4cVMnfMaWaV1hG6GAQUrsO",
+      "title": "Russell ‘can’t wait for this year to be over’",
+      "url": "https://www.formula1.com/en/latest/article/russell-cant-wait-for-this-year-to-be-over-as-he-explains-mercedes-testing-plan-for-abu-dhabi.66aXUfLiaj4K8XzjA9uZlj",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "5 storylines we're excited about ahead of the Abu Dhabi GP",
-      "url": "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F",
+      "title": "Hadjar confident of being ‘back in the mix’ in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/hadjar-confident-of-being-back-in-the-mix-in-abu-dhabi-as-he-assesses-red-bulls-qatar-struggles.5Wtxw4PlHmHCLNvFKWZFJ4",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "What tyres will the teams have for the Abu Dhabi Grand Prix?",
-      "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7",
+      "title": "'Everything is very clear' on Ferrari team orders – Leclerc",
+      "url": "https://www.formula1.com/en/latest/article/everything-is-very-clear-leclerc-explains-ferrari-team-orders-situation-in-abu-dhabi.4HdDJWCbL8mmYtmpjPq6kq",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "What is the weather forecast for the Abu Dhabi Grand Prix?",
-      "url": "https://www.formula1.com/en/latest/article/what-is-the-weather-forecast-for-the-2026-abu-dhabi-grand-prix.7qCffDhaIvrG4aZCJekQOT",
+      "title": "Abu Dhabi a 'different story compared to Qatar' – Antonelli",
+      "url": "https://www.formula1.com/en/latest/article/different-story-compared-to-qatar-antonelli-downplays-mercedes-pace-advantage-in-abu-dhabi.1kRF1x8Dzsabq1qP3mxUMp",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "How to stream the 2026 Abu Dhabi Grand Prix on F1 TV Premium",
-      "url": "https://www.formula1.com/en/latest/article/how-to-stream-the-formula-1-2026-abu-dhabi-grand-prix-on-f1-tv-premium.7LHc1zWGr0nP9nsgG3Iz97",
+      "title": "Norris explains why 2026 feels like his ‘best year in F1’",
+      "url": "https://www.formula1.com/en/latest/article/norris-expecting-exciting-weekend-in-abu-dhabi-as-he-explains-why-2026-feels-like-his-best-year-in-f1.7uzLjo2eDpyDwFd64wJcjn",
       "image": null,
       "date": null,
       "tag": "F1 News"
@@ -21422,7 +21422,7 @@ window.F1_DATA = {
     "live": "jolpica:22rounds",
     "results": "jolpica:22races",
     "news": "scraped:8",
-    "scrapedAt": "2026-12-03T07:03:51.355Z",
+    "scrapedAt": "2026-12-04T07:05:55.774Z",
     "openf1": "enriched:22races",
     "bios": "jolpica:36",
     "circuits": "jolpica:24",
