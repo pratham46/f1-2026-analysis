@@ -2,7 +2,7 @@
 // Source: cloudflare/worker assemble() — regenerate with: npm run seed.
 // The live dashboard prefers the Worker /api/data; this is the fallback when offline.
 window.F1_DATA = {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "model": "js-weighted-montecarlo-v2",
   "model_cv_mae": 2.71,
   "seasons_used": [
@@ -3336,15 +3336,15 @@ window.F1_DATA = {
     "name": "Abu Dhabi GP",
     "date": "2026-12-06",
     "circuit_id": "abu_dhabi",
-    "days_until": 3
+    "days_until": 2
   },
   "next_race_weather": {
     "circuit_id": "abu_dhabi",
     "date": "2026-12-06",
-    "t_max": 27.5,
-    "t_min": 18,
+    "t_max": 27.7,
+    "t_min": 17.5,
     "rain_prob": 0,
-    "wind_max": 15.4
+    "wind_max": 13.5
   },
   "real_driver_standings_2026": [
     {
@@ -6069,6 +6069,11 @@ window.F1_DATA = {
       "dob": "2000-05-11",
       "nationality": "Japanese",
       "wiki": "http://en.wikipedia.org/wiki/Yuki_Tsunoda"
+    },
+    "vandoorne": {
+      "dob": "1992-03-26",
+      "nationality": "Belgian",
+      "wiki": "http://en.wikipedia.org/wiki/Stoffel_Vandoorne"
     },
     "max_verstappen": {
       "dob": "1997-09-30",
@@ -21362,57 +21367,57 @@ window.F1_DATA = {
   },
   "news": [
     {
-      "title": "The state of play in F2 as title-deciding weekend awaits",
-      "url": "https://www.formula1.com/en/latest/article/the-state-of-play-in-f2-as-title-deciding-abu-dhabi-weekend-awaits.1E5WTqCbAguTwOMaiGrFAU",
+      "title": "Best Qualifying bets for the Abu Dhabi Grand Prix",
+      "url": "https://www.formula1.com/en/latest/article/best-qualifying-bets-available-on-the-market-for-the-abu-dhabi-grand-prix.cwOABksl9vn7x1tyBCFPP",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Inside the F1 drivers' end-of-season dinner",
-      "url": "https://www.formula1.com/en/latest/article/inside-the-f1-drivers-dinner-that-became-a-season-ending-tradition-from-lewis-hamiltons-idea-to-george-russell-being-pranked.2r4TH6PIj8CC7I1ykWY2Rk",
+      "title": "Permane explains Racing Bulls’ ‘toughest Friday of the year’",
+      "url": "https://www.formula1.com/en/latest/article/permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "All the stories that got the Abu Dhabi paddock talking",
-      "url": "https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-abu-dhabi-paddock-talking.36GggklnmQf0MbGE3T8d0D",
+      "title": "What the teams said – Friday in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-friday-in-abu-dhabi-2026.3EdrjRE3VUBzfMz7XoLzsR",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Russell ‘can’t wait for this year to be over’",
-      "url": "https://www.formula1.com/en/latest/article/russell-cant-wait-for-this-year-to-be-over-as-he-explains-mercedes-testing-plan-for-abu-dhabi.66aXUfLiaj4K8XzjA9uZlj",
+      "title": "Are we set for a McLaren vs Red Bull shootout in Abu Dhabi?",
+      "url": "https://www.formula1.com/en/latest/article/are-we-set-for-a-mclaren-vs-red-bull-shootout-in-abu-dhabi.1rrRJdgboEw0URChQSjjRt",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Hadjar confident of being ‘back in the mix’ in Abu Dhabi",
-      "url": "https://www.formula1.com/en/latest/article/hadjar-confident-of-being-back-in-the-mix-in-abu-dhabi-as-he-assesses-red-bulls-qatar-struggles.5Wtxw4PlHmHCLNvFKWZFJ4",
+      "title": "Hamilton reflects on difficult day for Ferrari in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/weve-got-some-more-performance-to-find-hamilton-reflects-on-difficult-friday-for-ferrari-in-abu-dhabi.2rYF4nC2MEQtP5sHjT1N3o",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "'Everything is very clear' on Ferrari team orders – Leclerc",
-      "url": "https://www.formula1.com/en/latest/article/everything-is-very-clear-leclerc-explains-ferrari-team-orders-situation-in-abu-dhabi.4HdDJWCbL8mmYtmpjPq6kq",
+      "title": "McLaren's pace 'surprised me' in Abu Dhabi practice – Hadjar",
+      "url": "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Abu Dhabi a 'different story compared to Qatar' – Antonelli",
-      "url": "https://www.formula1.com/en/latest/article/different-story-compared-to-qatar-antonelli-downplays-mercedes-pace-advantage-in-abu-dhabi.1kRF1x8Dzsabq1qP3mxUMp",
+      "title": "Piastri upbeat as McLaren eye Abu Dhabi pole",
+      "url": "https://www.formula1.com/en/latest/article/the-potential-is-definitely-there-piastri-encouraged-by-mclarens-pace-in-abu-dhabi-as-norris-tops-fp2.Oubv1npi0w85HAFnzz9rN",
       "image": null,
       "date": null,
       "tag": "F1 News"
     },
     {
-      "title": "Norris explains why 2026 feels like his ‘best year in F1’",
-      "url": "https://www.formula1.com/en/latest/article/norris-expecting-exciting-weekend-in-abu-dhabi-as-he-explains-why-2026-feels-like-his-best-year-in-f1.7uzLjo2eDpyDwFd64wJcjn",
+      "title": "How Mercedes knew Abu Dhabi would be ‘a bit of a challenge’",
+      "url": "https://www.formula1.com/en/latest/article/never-a-strong-circuit-for-us-russell-on-how-mercedes-knew-abu-dhabi-would-be-a-bit-of-a-challenge.2EdXmrV2s0ZyQ58ddAjJbK",
       "image": null,
       "date": null,
       "tag": "F1 News"
@@ -21422,9 +21427,9 @@ window.F1_DATA = {
     "live": "jolpica:22rounds",
     "results": "jolpica:22races",
     "news": "scraped:8",
-    "scrapedAt": "2026-12-04T07:05:55.774Z",
+    "scrapedAt": "2026-12-05T07:01:54.253Z",
     "openf1": "enriched:22races",
-    "bios": "jolpica:36",
+    "bios": "jolpica:37",
     "circuits": "jolpica:24",
     "weather": "open-meteo",
     "subrequests": 11
